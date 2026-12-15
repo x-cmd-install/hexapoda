@@ -15,7 +15,7 @@
   binname: hexapoda
   visiblename: editors/hexapoda
   version: 1.0.0
-  origversion: 1.0.0_2
+  origversion: 1.0.0_3
   status: newest
   summary: Colorful modal hex editor
   maintainers:
